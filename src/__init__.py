@@ -1,0 +1,1 @@
+"""Shadow generator package."""
